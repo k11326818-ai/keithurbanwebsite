@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership | Keith Urban</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Keith Urban</a>
+      <button class="mobile-menu-button" id="menuButton" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="songs.html">Songs</a>
+        <a href="shop.html">Shop</a>
+        <a class="active" href="membership.html">Membership</a>
+        <a href="tour.html">Tour</a>
+        <a href="donation.html">Donation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Fan access</span>
+        <h1>Choose your membership card</h1>
+        <p>Select a membership option to unlock exclusive fan perks, priority access, and meet-and-greet opportunities.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container page-grid">
+        <article class="page-card fan-card-selector">
+          <h3>Fan Card</h3>
+          <p class="eyebrow">Choose your card style and amount</p>
+          <p>Pick the fan card that fits your support level and unlock exclusive benefits instantly.</p>
+
+          <label for="fanCardType">Card type</label>
+          <select id="fanCardType" class="selector-input">
+            <option value="Classic">Classic Fan Card</option>
+            <option value="Silver">Silver Fan Card</option>
+            <option value="Gold">Gold Fan Card</option>
+          </select>
+
+          <div class="selector-summary" id="fanCardSummary">
+            <strong>Classic Fan Card</strong>
+            <p>$200 • Includes newsletter updates and early access offers</p>
+          </div>
+
+          <a class="button primary" id="fanCardButton" href="payment.html">Choose Fan Card</a>
+        </article>
+
+        <article class="page-card fan-card-selector">
+          <h3>VIP Membership</h3>
+          <p class="eyebrow">Choose your premium level</p>
+          <p>Upgrade to premium access with exclusive merch, earlier notifications, and priority entry.</p>
+
+          <label for="vipCardType">Membership type</label>
+          <select id="vipCardType" class="selector-input">
+            <option value="VIP">VIP Membership</option>
+            <option value="Premium">Premium Membership</option>
+            <option value="Elite">Elite Membership</option>
+          </select>
+
+          <div class="selector-summary" id="vipCardSummary">
+            <strong>VIP Membership</strong>
+            <p>$300 • Includes priority ticket access and VIP merch perks</p>
+          </div>
+
+          <a class="button primary" id="vipCardButton" href="payment.html">Choose VIP Membership</a>
+        </article>
+
+        <article class="page-card fan-card-selector">
+          <h3>Meet & Greet Package</h3>
+          <p class="eyebrow">Choose your experience level</p>
+          <p>Select the meet-and-greet package that fits your ideal event experience.</p>
+
+          <label for="meetCardType">Experience type</label>
+          <select id="meetCardType" class="selector-input">
+            <option value="Standard">Standard Meet & Greet</option>
+            <option value="Deluxe">Deluxe Meet & Greet</option>
+            <option value="Ultimate">Ultimate Meet & Greet</option>
+          </select>
+
+          <div class="selector-summary" id="meetCardSummary">
+            <strong>Standard Meet & Greet</strong>
+            <p>$500 • Includes meet-and-greet access and premium event benefits</p>
+          </div>
+
+          <a class="button primary" id="meetCardButton" href="contact.html">Request package</a>
+        </article>
+
+        <article class="page-card fan-card-selector">
+          <h3>Gold Fan Pass</h3>
+          <p class="eyebrow">Choose your premium pass level</p>
+          <p>Choose a gold-level package for premium seating, exclusive merch, and added VIP access.</p>
+
+          <label for="goldCardType">Pass type</label>
+          <select id="goldCardType" class="selector-input">
+            <option value="Gold">Gold Fan Pass</option>
+            <option value="Diamond">Diamond Fan Pass</option>
+            <option value="Platinum">Platinum Fan Pass</option>
+          </select>
+
+          <div class="selector-summary" id="goldCardSummary">
+            <strong>Gold Fan Pass</strong>
+            <p>$500 • Includes premium seating priority and exclusive merch</p>
+          </div>
+
+          <a class="button primary" id="goldCardButton" href="payment.html">Choose Gold Fan Pass</a>
+        </article>
+
+        <article class="page-card fan-card-selector">
+          <h3>Platinum Experience</h3>
+          <p class="eyebrow">Choose your elite experience</p>
+          <p>Unlock the most premium perks, concierge support, and elevated event access.</p>
+
+          <label for="platinumCardType">Experience type</label>
+          <select id="platinumCardType" class="selector-input">
+            <option value="Platinum">Platinum Experience</option>
+            <option value="Prestige">Prestige Experience</option>
+            <option value="Elite">Elite Experience</option>
+          </select>
+
+          <div class="selector-summary" id="platinumCardSummary">
+            <strong>Platinum Experience</strong>
+            <p>$500 • Includes luxury event perks and concierge support</p>
+          </div>
+
+          <a class="button primary" id="platinumCardButton" href="contact.html">Request Platinum</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Keith Urban. All rights reserved.</p>
+      <div class="social-links">
+        <a class="social-link" href="https://www.instagram.com/keithurban/?hl=en" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+            <path d="M7 2C4.238 2 2 4.238 2 7v10c0 2.762 2.238 5 5 5h10c2.762 0 5-2.238 5-5V7c0-2.762-2.238-5-5-5H7zm0 2h10c1.654 0 3 1.346 3 3v10c0 1.654-1.346 3-3 3H7c-1.654 0-3-1.346-3-3V7c0-1.654 1.346-3 3-3zm5 2a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z"/>
+          </svg>
+          <span class="sr-only">Instagram</span>
+        </a>
+        <a class="social-link" href="https://www.tiktok.com/@_privatekeith?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+            <path d="M17.5 2.5h-2.8v6.2a4.7 4.7 0 01-4.7-4.7H7.5a8.5 8.5 0 008.5 8.5h.2V8.2h2.3V2.5z" />
+            <path d="M12.5 15.7a3.7 3.7 0 100 7.4 3.7 3.7 0 000-7.4z" />
+          </svg>
+          <span class="sr-only">TikTok</span>
+        </a>
+        <a class="social-link" href="https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf?si=Bsl34nFwTIOWbwi8QUyrZQ" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+            <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm4.75 13.25a.75.75 0 01-1.03.26 8.27 8.27 0 00-5.44-1.77 8.28 8.28 0 00-4.8 1.19.75.75 0 01-.71-1.32 9.78 9.78 0 015.68-1.42c2.1 0 4.12.55 5.85 1.6a.75.75 0 01.25 1.34zm.1-3.7a.75.75 0 01-1.03.28 11.17 11.17 0 00-6.23-1.95 11.16 11.16 0 00-6.55 1.62.75.75 0 01-.82-1.26 12.66 12.66 0 017.37-1.85c2.7 0 5.2.7 7.28 2a.75.75 0 01.18 1.1zm.46-3.74a.75.75 0 01-1.03.29 14.95 14.95 0 00-8.72-2.74 14.96 14.96 0 00-9 2.7.75.75 0 01-.74-1.3A16.46 16.46 0 018.7 5.5 16.45 16.45 0 0117.8 7.1a.75.75 0 01.47.71z"/>
+          </svg>
+          <span class="sr-only">Spotify</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

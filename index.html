@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keith Urban | Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Keith Urban</a>
+      <button class="mobile-menu-button" id="menuButton" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="songs.html">Songs</a>
+        <a href="shop.html">Shop</a>
+        <a href="membership.html">Membership</a>
+        <a href="tour.html">Tour</a>
+        <a href="donation.html">Donation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Official Artist Site</span>
+          <h1>Keith Urban <span class="verified-badge" aria-label="Verified artist">?</span></h1>
+          <p>Grammy-winning country superstar, guitarist, songwriter, and performer known for electrifying live shows and timeless hits.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="music.html">Listen Now</a>
+            <a class="button secondary" href="tour.html">Tour Dates</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="hero-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Keith_Urban.jpg" alt="Keith Urban performing" />
+            <div class="hero-card-details">
+              <p>New album</p>
+              <strong>The Speed of Now</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section featured-banner">
+      <div class="container">
+        <div class="sliding-banner" aria-label="Featured highlights">
+          <div class="slide active">
+            <div class="slide-copy">
+              <p class="eyebrow">New release</p>
+              <h3>The Speed of Now is live</h3>
+              <p>Step into a polished collection of modern country anthems built for the stage and the heart.</p>
+              <a class="button primary" href="music.html">Listen now</a>
+            </div>
+            <div class="slide-media">
+              <img src="speed.png" alt="Keith Urban album artwork" />
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-copy">
+              <p class="eyebrow">On tour</p>
+              <h3>See Keith Urban live this season</h3>
+              <p>Experience electrifying performances filled with guitar-driven energy and unforgettable melodies.</p>
+              <a class="button primary" href="tour.html">View dates</a>
+            </div>
+            <div class="slide-media">
+              <img src="fight.jpg" alt="Keith Urban performing live" />
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-copy">
+              <p class="eyebrow">Behind the scenes</p>
+              <h3>Stories, songs, and unforgettable moments</h3>
+              <p>Discover the artistry behind the music with a closer look at his journey and creative process.</p>
+              <a class="button primary" href="about.html">Read bio</a>
+            </div>
+            <div class="slide-media">
+              <img src="som.jpg" alt="Keith Urban in a live performance moment" />
+            </div>
+          </div>
+          <div class="banner-dots" aria-label="Slide navigation">
+            <button class="banner-dot active" data-slide="0" aria-label="Show slide 1"></button>
+            <button class="banner-dot" data-slide="1" aria-label="Show slide 2"></button>
+            <button class="banner-dot" data-slide="2" aria-label="Show slide 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section featured-banner">
+      <div class="container">
+        <div class="highlight-banner">
+          <div>
+            <p class="eyebrow">Now streaming</p>
+            <h3>Discover Keith Urban’s latest songs and official videos</h3>
+          </div>
+          <a class="button primary" href="songs.html">Explore songs</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span>Meet the artist</span>
+          <h2>Country storytelling with a rock edge and a global heartbeat.</h2>
+        </div>
+        <div class="about-grid">
+          <div>
+            <p>Keith Urban has built a remarkable career through his dynamic guitar work, heartfelt songwriting, and a sound that blends country roots with pop and rock energy. He rose to international fame with chart-topping albums and unforgettable performances.</p>
+            <div class="stats-strip">
+              <div>
+                <strong>4</strong>
+                <span>Grammy Awards</span>
+              </div>
+              <div>
+                <strong>15M+</strong>
+                <span>Monthly listeners</span>
+              </div>
+              <div>
+                <strong>30+</strong>
+                <span>Countries toured</span>
+              </div>
+            </div>
+            <div class="cards-grid" style="margin-top: 1.5rem;">
+              <article class="music-card">
+                <img src="speed.png" alt="The Speed of Now album cover" />
+                <div class="card-body">
+                  <h3>The Speed of Now</h3>
+                  <p>A bold collection of country-pop anthems featuring polished production, sharp guitar work, and emotionally resonant lyrics.</p>
+                  <a class="button tertiary" href="https://youtu.be/fZNlII0JF8o?si=DIS_SmFGF5ZEeOGU" target="_blank" rel="noopener noreferrer">Play Album</a>
+                </div>
+              </article>
+              <article class="music-card">
+                <img src="wild1.jpg" alt="Wild Hearts album cover" />
+                <div class="card-body">
+                  <h3>Wild Hearts</h3>
+                  <p>A feel-good single celebrating freedom, connection, and the thrill of chasing a dream with heart and energy.</p>
+                  <a class="button tertiary" href="https://youtu.be/DFmLWkooQ7I?si=-NGPSPjDt8Zm4EXd" target="_blank" rel="noopener noreferrer">Watch Video</a>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div>
+            <ul class="feature-list">
+              <li><strong>4 Grammy Awards</strong> including Best Male Country Vocal Performance</li>
+              <li><strong>15+ million</strong> monthly listeners on streaming platforms</li>
+              <li><strong>Sold-out tours</strong> across North America, Australia, and Europe</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tour" id="tour">
+      <div class="container">
+        <div class="section-header">
+          <span>Live performances</span>
+          <h2>Catch Keith Urban on stage this season.</h2>
+        </div>
+        <div class="highlight-banner">
+          <div>
+            <p class="eyebrow">Featured event</p>
+            <h3>New tour dates are now available</h3>
+          </div>
+          <a class="button primary" href="tour.html">View all dates</a>
+        </div>
+        <div class="tour-grid">
+          <div class="tour-card">
+            <p class="tour-date">Jul 04, 2026</p>
+            <strong>Houston, TX</strong>
+            <p>Eleanor Tinsley Park</p>
+          </div>
+          <div class="tour-card">
+            <p class="tour-date">Jul 11, 2026</p>
+            <strong>Prior Lake, MN</strong>
+            <p>Lakefront Park</p>
+          </div>
+          <div class="tour-card">
+            <p class="tour-date">Jul 24, 2026</p>
+            <strong>St. John’s, Canada</strong>
+            <p>Churchill Park</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section media" id="media">
+      <div class="container">
+        <div class="section-header">
+          <span>Media highlights</span>
+          <h2>Music videos, live moments, and a closer look at Keith Urban.</h2>
+        </div>
+        <div class="video-grid">
+          <div class="video-card">
+            <div class="video-poster">
+              <img src="fight.jpg" alt="Keith Urban performance" />
+              <div class="video-poster-content">
+                <p>Watch The Fighter on YouTube</p>
+                <a href="https://youtu.be/GzT4p-OaJ5c?si=hiPAr2DV5J1Nlg8H" target="_blank" rel="noopener noreferrer">Open video</a>
+              </div>
+            </div>
+          </div>
+          <div class="video-card">
+            <div class="video-poster">
+              <img src="som.jpg" alt="Keith Urban performance" />
+              <div class="video-poster-content">
+                <p>Watch Somebody Like You on YouTube</p>
+                <a href="https://www.youtube.com/watch?v=eiBinM-f-Pk&source_ve_path=MTc4NDI0" target="_blank" rel="noopener noreferrer">Open video</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cards-grid">
+          <article class="music-card">
+            <img src="live.jpg" alt="Keith Urban on stage" />
+            <div class="card-body">
+              <h3>Live energy</h3>
+              <p>Experience the raw energy of Keith Urban’s concerts, where country storytelling meets explosive guitar work.</p>
+              <a class="button tertiary" href="tour.html">View tours</a>
+            </div>
+          </article>
+          <article class="music-card">
+            <img src="live1.jpg" alt="Keith Urban in studio" />
+            <div class="card-body">
+              <h3>Photo gallery</h3>
+              <p>From behind-the-scenes moments to iconic stage appearances, this gallery celebrates his journey.</p>
+              <a class="button tertiary" href="about.html">Read bio</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-header">
+            <span>Stay in touch</span>
+            <h2>Join the official mailing list for tour updates, new music, and exclusive videos.</h2>
+          </div>
+          <p>Be the first to hear about exclusive releases, VIP presales, and special events.</p>
+        </div>
+        <form class="newsletter-form" id="homeNewsletterForm" action="#" method="post">
+          <label for="email">Email address</label>
+          <input type="email" id="homeEmail" name="email" placeholder="your.email@example.com" required />
+          <button type="submit" class="button primary">Subscribe</button>
+          <p class="form-message" id="homeFormMessage" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Keith Urban. All rights reserved.</p>
+      <div class="social-links">
+        <a class="social-link" href="https://www.instagram.com/keithurban/?hl=en" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+            <path d="M7 2C4.238 2 2 4.238 2 7v10c0 2.762 2.238 5 5 5h10c2.762 0 5-2.238 5-5V7c0-2.762-2.238-5-5-5H7zm0 2h10c1.654 0 3 1.346 3 3v10c0 1.654-1.346 3-3 3H7c-1.654 0-3-1.346-3-3V7c0-1.654 1.346-3 3-3zm5 2a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z"/>
+          </svg>
+          <span class="sr-only">Instagram</span>
+        </a>
+        <a class="social-link" href="https://www.tiktok.com/@_privatekeith?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+            <path d="M17.5 2.5h-2.8v6.2a4.7 4.7 0 01-4.7-4.7H7.5a8.5 8.5 0 008.5 8.5h.2V8.2h2.3V2.5z" />
+            <path d="M12.5 15.7a3.7 3.7 0 100 7.4 3.7 3.7 0 000-7.4z" />
+          </svg>
+          <span class="sr-only">TikTok</span>
+        </a>
+        <a class="social-link" href="https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf?si=Bsl34nFwTIOWbwi8QUyrZQ" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+            <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm4.75 13.25a.75.75 0 01-1.03.26 8.27 8.27 0 00-5.44-1.77 8.28 8.28 0 00-4.8 1.19.75.75 0 01-.71-1.32 9.78 9.78 0 015.68-1.42c2.1 0 4.12.55 5.85 1.6a.75.75 0 01.25 1.34zm.1-3.7a.75.75 0 01-1.03.28 11.17 11.17 0 00-6.23-1.95 11.16 11.16 0 00-6.55 1.62.75.75 0 01-.82-1.26 12.66 12.66 0 017.37-1.85c2.7 0 5.2.7 7.28 2a.75.75 0 01.18 1.1zm.46-3.74a.75.75 0 01-1.03.29 14.95 14.95 0 00-8.72-2.74 14.96 14.96 0 00-9 2.7.75.75 0 01-.74-1.3A16.46 16.46 0 018.7 5.5 16.45 16.45 0 0117.8 7.1a.75.75 0 01.47.71z"/>
+          </svg>
+          <span class="sr-only">Spotify</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTopButton" aria-label="Scroll to top">?</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

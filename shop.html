@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | Keith Urban</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="shop-page">
+  <div class="shop-shell">
+    <header class="shop-header">
+      <a class="shop-brand" href="index.html">Keith Urban</a>
+      <nav class="shop-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="shop.html">Shop</a>
+        <a href="tour.html">Tour</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="shop-main">
+      <section class="shop-hero">
+        <div class="shop-hero-copy">
+          <p class="shop-kicker">Official merchandise</p>
+          <h1>Shop.</h1>
+          <p>Premium drops, collector pieces, and everyday essentials made for fans who want the energy of the stage in their daily life.</p>
+          <a class="shop-cta" href="#products">View collection</a>
+        </div>
+        <div class="shop-hero-visual">
+          <div class="shop-slideshow" aria-label="Featured merchandise slideshow">
+            <img class="shop-slide active" src="sh.jpg" alt="Keith Urban merchandise" />
+            <img class="shop-slide" src="sh1.jpg" alt="Keith Urban merchandise" />
+            <img class="shop-slide" src="sh2.jpg" alt="Keith Urban merchandise" />
+          </div>
+          <div class="shop-slide-dots" aria-label="Slide navigation">
+            <button class="shop-slide-dot active" type="button" data-slide="0" aria-label="Show slide 1"></button>
+            <button class="shop-slide-dot" type="button" data-slide="1" aria-label="Show slide 2"></button>
+            <button class="shop-slide-dot" type="button" data-slide="2" aria-label="Show slide 3"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="shop-products" id="products">
+        <article class="shop-product-card">
+          <img src="tee.webp" alt="Tour tee" />
+          <div class="shop-product-body">
+            <h3>Tour Tee</h3>
+            <p>Classic fit cotton tee with a bold graphic for concert nights and everyday wear.</p>
+            <div class="shop-product-meta">
+              <span class="shop-price">$300</span>
+              <a class="shop-product-btn" href="product.html?product=tour-tee">Buy now</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="shop-product-card">
+          <img src="hoodie.jpg" alt="Signature hoodie" />
+          <div class="shop-product-body">
+            <h3>Signature Hoodie</h3>
+            <p>Soft heavyweight hoodie made for comfort, late nights, and a polished stage-ready look.</p>
+            <div class="shop-product-meta">
+              <span class="shop-price">$500</span>
+              <a class="shop-product-btn" href="product.html?product=signature-hoodie">Buy now</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="shop-product-card">
+          <img src="pot.webp" alt="Collector poster" />
+          <div class="shop-product-body">
+            <h3>Collector Poster</h3>
+            <p>A limited-edition print featuring a striking image from the latest era.</p>
+            <div class="shop-product-meta">
+              <span class="shop-price">$1000</span>
+              <a class="shop-product-btn" href="product.html?product=collector-poster">Buy now</a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <footer class="shop-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Keith Urban. All rights reserved.</p>
+      <div class="social-links">
+        <a href="contact.html">Contact</a>
+        <a href="membership.html">Membership</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

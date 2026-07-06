@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product | Keith Urban</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="shop-page">
+  <div class="shop-shell">
+    <header class="shop-header">
+      <a class="shop-brand" href="index.html">Keith Urban</a>
+      <nav class="shop-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="shop.html">Shop</a>
+        <a href="tour.html">Tour</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="product-main">
+      <section class="product-detail" id="productDetail">
+        <div class="product-gallery">
+          <img id="productImage" src="speed.png" alt="Keith Urban product" />
+        </div>
+        <div class="product-info">
+          <p class="shop-kicker" id="productKicker">Limited drop</p>
+          <h1 id="productTitle">Product</h1>
+          <p class="product-price" id="productPrice">$0</p>
+          <p class="product-description" id="productDescription">Loading product details...</p>
+
+          <div class="product-options">
+            <label for="sizeSelect">Select size</label>
+            <select id="sizeSelect">
+              <option>XS</option>
+              <option>S</option>
+              <option selected>M</option>
+              <option>L</option>
+              <option>XL</option>
+            </select>
+          </div>
+
+          <div class="product-actions">
+            <button class="shop-cta" id="buyNowButton" type="button">Buy now</button>
+            <a class="shop-product-btn" href="shop.html">Back to shop</a>
+          </div>
+
+          <div class="purchase-options" id="purchase-options" hidden>
+            <h3>Choose how you want to pay</h3>
+            <p>Select a payment method for this purchase.</p>
+            <div class="purchase-options-buttons">
+              <a class="shop-cta purchase-option-btn" href="payment.html?product=1">Debit card</a>
+              <a class="shop-product-btn purchase-option-btn" href="contact.html#management">Contact management</a>
+            </div>
+          </div>
+
+          <div class="product-meta-card">
+            <h3 id="productMetaHeading">Included with every order</h3>
+            <ul id="productFeatures">
+              <li>Official merch packaging</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="shop-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Keith Urban. All rights reserved.</p>
+      <div class="social-links">
+        <a href="contact.html">Contact</a>
+        <a href="membership.html">Membership</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
